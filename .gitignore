@@ -1,0 +1,9 @@
+node_modules/
+vendor/
+public/build/
+.vite/
+.DS_Store
+*.log
+.env
+composer.lock
+

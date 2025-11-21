@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Content-Pfade für TailwindCSS v4 (relativ zur Projektwurzel) */
+@source "../resources/**/*.{js,php}";
+@source "../../app/**/*.php";
+@source "../../index.php";
+
+/* Dark Mode Variante für TailwindCSS v4 */
+@variant dark (&:where(.dark, .dark *));
+
+/* Custom Styles */
+[x-cloak] {
+    display: none !important;
+}
+
